@@ -1,0 +1,12 @@
+@import '/src/app/color-palette.scss';
+
+.hint-item{
+    color: $primary-white-text;
+    background-color: $fifth-blue-bg;
+    border-radius: 1vh;
+    padding: 2vh;
+    margin: 0;
+    margin-bottom: 3vh;
+    font-size: 27px;
+    font-family: monospace;
+}

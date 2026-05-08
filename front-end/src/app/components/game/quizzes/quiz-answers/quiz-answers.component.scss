@@ -1,0 +1,36 @@
+@import '/src/app/color-palette.scss';
+
+.answers-section {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 5vh;
+    margin-top: 8vh;
+}
+
+.answers-section-admin-view {
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    margin-top: 7vh;
+}
+
+.answers-container {
+    position: relative;
+    transition: opacity 0.3s ease-out;
+}
+
+.answers-container.selected-answer {
+    pointer-events: none;
+}
+
+.hidden-answer {
+    opacity: 0;
+    transition: opacity 0.3s ease-out;
+}
+
+.number-of-correct-answer{
+    font-size: 1.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+}

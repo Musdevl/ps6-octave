@@ -1,0 +1,70 @@
+@import '/src/app/color-palette.scss';
+
+.question-header-section {
+    background-color: $secondary-white-bg;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow:$primary-box-shadow;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    //flex-wrap: wrap;
+    height: 100%;
+}
+
+.question-title {
+    font-family: monospace;
+
+}
+
+.user-view{
+    width: 100%;
+}
+
+.admin-view{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    width: 65%;
+}
+
+.answer-counter {
+    font-size: 30px;
+    font-family: monospace;
+}
+
+.button {
+    padding: 10px 20px;
+    width: 8vw;
+    background-color: $third-blue-bg;
+    color: $primary-white-btn;
+    border: none;
+    border-radius: 10px;
+    transition: background-color 0.3s ease-in-out;
+    font-size: 20px;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.4);
+}
+
+.button:hover {
+    cursor: pointer;
+    background-color: $third-btn-blue-hover;
+}
+
+@media (max-width: 992px) {
+
+    .button {
+        width: auto;
+    }
+
+}
+
+.question-header-multi-container{
+    display: flex;
+    gap: 20px;
+    width: 35%;
+    align-items: center;
+    justify-content: flex-end;
+}

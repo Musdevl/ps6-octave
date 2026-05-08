@@ -1,0 +1,30 @@
+<section class="multiplayer-profile-list-section">
+  <!--<input type="text" id="search-bar" class="search-input" [(ngModel)]="searchQuery"
+         placeholder="Rechercher un joueur...">-->
+
+  <h2 class="title">Joueurs dans la partie <span id="player-count">({{ players.length }})</span></h2>
+
+
+  <section class="profile-grid">
+    <div class="player-card" *ngFor="let player of filteredPlayers()">
+
+      <div class="player-avatar">
+        <div *ngIf="player.profile.profilePicture !== 'empty_path'" class="avatar-img"
+          [ngStyle]="{'background-image': 'url(' + basedUrl + '/upload/' + player.profile.profilePicture + ')'}">
+        </div>
+        <div *ngIf="player.profile.profilePicture === 'empty_path'" class="avatar-initials">
+          {{ getInitials(player.profile) }}
+        </div>
+      </div>
+
+      <div class="player-name">
+        {{ player.profile.name }} {{ player.profile.lastName }}
+      </div>
+
+      <button class="kick-button" (click)="removePlayer(player.profile)">
+        Expulser
+      </button>
+
+    </div>
+  </section>
+</section>
